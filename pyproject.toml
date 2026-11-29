@@ -39,12 +39,12 @@ dev = [
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "ruff==0.17.6",
-    "schemathesis==4.33.4",
-    "zizmor==1.32.0",
+    "schemathesis==4.34.2",
+    "zizmor==1.33.1",
 ]
 
 [build-system]
-requires = ["uv_build==0.13.9"]
+requires = ["uv_build==0.13.10"]
 build-backend = "uv_build"
 
 [tool.ruff]
