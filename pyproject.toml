@@ -10,15 +10,15 @@ requires-python = ">=3.13"
 dependencies = [
     "alembic==1.20.1",
     "argon2-cffi==25.1.0",
-    "fastapi==0.165.0",
+    "fastapi==0.166.0",
     "jinja2==3.1.6",
     "limits==5.8.0",
-    "pg8000==1.31.6",
-    "pydantic-settings==2.16.3",
+    "pg8000==1.31.8",
+    "pydantic-settings==2.16.4",
     "python-multipart==0.0.34",
-    "sqlalchemy==2.1.9",
+    "sqlalchemy==2.1.10",
     "structlog==26.1.0",
-    "uvicorn==0.54.0",
+    "uvicorn==0.56.0",
 ]
 
 [project.scripts]
@@ -27,24 +27,24 @@ librelibrary = "librelibrary.cli:main"
 [dependency-groups]
 dev = [
     "actionlint-py==1.7.12.25",
-    "httpx==0.28.1",
-    "hypothesis==6.170.17",
+    "httpx==0.29.0",
+    "hypothesis==6.170.36",
     "mike==2.2.0",
     "mkdocs==1.6.1",
     "mkdocs-material==9.8.2",
     "mypy==2.4.1",
     "nox==2026.10.20",
-    "pip-licenses==5.5.5",
+    "pip-licenses==6.0.1",
     "pre-commit==4.7.0",
     "pytest==9.2.0",
     "pytest-cov==7.1.0",
     "ruff==0.17.6",
-    "schemathesis==4.33.4",
-    "zizmor==1.32.0",
+    "schemathesis==4.35.3",
+    "zizmor==1.33.1",
 ]
 
 [build-system]
-requires = ["uv_build==0.13.9"]
+requires = ["uv_build==0.13.13"]
 build-backend = "uv_build"
 
 [tool.ruff]
